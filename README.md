@@ -1,6 +1,6 @@
 # NPU-Accelerated Real-Time YOLOv8n Object Detection on Vicharak AXON
 
-**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681) · [Portfolio](https://antonyjose681.github.io))  
+**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681))  
 **Target Platform:** Vicharak AXON AIoT SBC — Rockchip RK3588 (Quad A76 + Quad A55 | 6-TOPS NPU)  
 **Presentation Theme:** Silicon Cobalt & Electric Teal *(12-Slide Technical Architecture & Evaluation Case Study)*
 
